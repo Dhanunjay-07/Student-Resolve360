@@ -1,0 +1,25 @@
+/.metadata/
+
+# Local environment and secret configuration
+.env
+.env.*
+!.env.example
+**/application-local.properties
+**/application-local.yml
+**/application-local.yaml
+**/application-secret*.properties
+**/application-secret*.yml
+**/application-secret*.yaml
+**/application-secrets.properties
+**/application-secrets.yml
+**/application-secrets.yaml
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+
+# Build and dependency outputs
+**/target/
+**/node_modules/
+Frontend/dist/
+Frontend/build/

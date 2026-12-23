@@ -1,0 +1,13 @@
+export { authService } from './authService';
+export { userService } from './userService';
+export { departmentService } from './departmentService';
+export { staffService } from './staffService';
+export { studentService } from './studentService';
+export { requestService } from './requestService';
+export { routingService } from './routingService';
+export { taskService } from './taskService';
+export { resolutionService } from './resolutionService';
+export { notificationService } from './notificationService';
+export { dashboardService } from './dashboardService';
+export { analyticsService } from './analyticsService';
+export { aiService } from './aiService';
